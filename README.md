@@ -8,7 +8,7 @@ Developed by [Eric Normandeau](https://github.com/enormandeau) in
 [Louis Bernatchez](http://www.bio.ulaval.ca/louisbernatchez/presentation.htm)'s
 laboratory.
 
-Licence information at the end of this file.
+Licence information at the end of this file
 
 ## Description
 
