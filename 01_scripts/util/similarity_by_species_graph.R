@@ -13,7 +13,21 @@ wanted_samples = samples #c("sample-01", "sample-05")
 # TODO Produce jpeg 1 image per species in subfolder
 for (wanted_species in species) {
 
+    # Subset for each species
     dd = d[d$Sample %in% wanted_samples & d$Species == wanted_species, ]
+
+    # For each species, add fake values for samples without reads so they are
+    # presented in the figure
+    present_samples = sort(unique(dd$Sample))
+    missing_samples = samples[!(samples %in% present_samples)]
+
+    for (s in missing_samples) {
+        missing_info = dd[1,]
+        missing_info[1] = s
+        missing_info[4] = 1
+        missing_info[5] = 1
+        dd = rbind(dd, missing_info)
+    }
 
     # Plot similarity by site for wanted species
     png(paste0("12_results/02_figures_hit_similarity/similarity_",

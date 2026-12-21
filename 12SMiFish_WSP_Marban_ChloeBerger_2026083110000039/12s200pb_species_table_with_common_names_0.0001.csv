@@ -1,0 +1,29 @@
+Group,Genus,Species,TaxonName,CommonName,Total,MB26-12S-BT01,MB26-12S-BT02,MB26-12S-BT03,MB26-12S-DUP01,MB26-12S-ST01,MB26-12S-ST02,MB26-12S-ST03,MB26-12S-ST04,MB26-12S-ST05,MB26-12S-ST06,MB26-12S-Temext1
+Bird,Aix,sponsa,Bird_Aix_sponsa,Canard branchu,116,0,0,0,0,9,21,35,0,0,51,0
+Bird,Anas,platyrhynchos,Bird_Anas_platyrhynchos,Canard colvert,77,0,0,0,0,7,0,0,0,0,70,0
+Catostomidae,Catostomus,commersonii,Catostomidae_Catostomus_commersonii,Meunier noir,51654,0,0,0,5437,0,383,14775,8118,8599,14342,0
+Centrarchidae,Lepomis,gibbosus,Centrarchidae_Lepomis_gibbosus,Crapet-soleil,3095,0,0,0,216,0,457,2422,0,0,0,0
+Cyprinidae,Phoxinus,neogaeus,Cyprinidae_Phoxinus_neogaeus,Méné ventre citron,25968,0,0,0,74,24412,0,0,208,65,1209,0
+Cyprinidae,Pimephales,promelas,Cyprinidae_Pimephales_promelas,Méné à grosse tête,9331,0,0,0,0,9331,0,0,0,0,0,0
+Cyprinidae,Notemigonus,crysoleucas,Cyprinidae_Notemigonus_crysoleucas,Méné jaune,7782,0,0,0,0,0,1054,6728,0,0,0,0
+Cyprinidae,Notropis,atherinoides,Cyprinidae_Notropis_atherinoides,Méné émeraude,4764,0,0,0,1584,0,0,0,1323,1857,0,0
+Cyprinidae,Phoxinus,eos,Cyprinidae_Phoxinus_eos,Méné ventre rouge du Nord,1214,0,0,0,0,1137,0,0,0,0,77,0
+Cyprinidae,Notropis,hudsonius,Cyprinidae_Notropis_hudsonius,Méné à queue tachée,450,0,0,0,122,0,0,0,115,213,0,0
+Esocidae,Esox,lucius,Esocidae_Esox_lucius,Grand brochet,59978,0,0,0,7809,0,2309,27134,8091,10338,4297,0
+Ictaluridae,Ameiurus,nebulosus,Ictaluridae_Ameiurus_nebulosus,Barbotte brune,192666,0,0,0,30499,0,40560,48011,37095,34710,1791,0
+Lotidae,Lota,lota,Lotidae_Lota_lota,Lotte,4392,0,0,0,1570,0,0,31,1508,688,595,0
+Mammal,Ornithorhynchus,anatinus,Mammal_Ornithorhynchus_anatinus,Ornithorynque,265348,60333,58568,45105,6984,2918,6560,1870,12838,9579,1998,58595
+Mammal,Bos,taurus,Mammal_Bos_taurus,Vache,27257,176,0,27081,0,0,0,0,0,0,0,0
+Mammal,Alces,alces,Mammal_Alces_alces,Orignal,5306,0,0,0,255,8,0,26,185,231,4601,0
+Mammal,Homo,sapiens,Mammal_Homo_sapiens,Humain,635,324,127,141,0,0,25,0,0,0,18,0
+Mammal,Castor,canadensis,Mammal_Castor_canadensis,Castor,263,0,0,0,30,0,70,0,0,0,163,0
+Mammal,Ondatra,zibethicus,Mammal_Ondatra_zibethicus,Rat musqué,94,0,0,0,0,0,0,0,0,0,94,0
+Mammal,Sus,scrofa,Mammal_Sus_scrofa,Cochon,85,0,0,0,0,0,0,0,42,0,43,0
+Percidae,Perca,flavescens,Percidae_Perca_flavescens,Perchaude,159656,0,0,0,22575,0,53932,25548,25036,32410,155,0
+Percidae,Percina,caprodes,Percidae_Percina_caprodes,Fouille-roche zébré,16518,0,0,0,3853,0,0,0,5287,7378,0,0
+Percidae,Sander,vitreus,Percidae_Sander_vitreus,Doré jaune,12029,0,0,0,2332,0,54,979,4516,4148,0,0
+Percidae,Sander,canadensis,Percidae_Sander_canadensis,Doré noir,3813,0,0,0,819,0,0,0,1944,1050,0,0
+Percopsidae,Percopsis,omiscomaycus,Percopsidae_Percopsis_omiscomaycus,Omisco,1767,0,0,0,805,0,0,0,627,335,0,0
+zMultiple,Hits,Percidae_Percina_caprodes : Percidae_Percina_copelandi,MultipleHits,na,949,0,0,0,73,0,0,0,361,515,0,0
+zMultiple,Hits,Comephoridae_Comephorus_dybowskii : Cottidae_Cottus_bairdii : Cottidae_Cottus_cognatus,MultipleHits,na,109,0,0,0,0,0,0,0,109,0,0,0
+Total,reads,by,sample,na,855316,60833,58695,72327,85037,37822,105425,127559,107403,112116,29504,58595
